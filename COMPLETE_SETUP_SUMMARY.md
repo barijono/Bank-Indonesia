@@ -342,8 +342,7 @@ Token Type:    Bearer
 Expires In:    3600 seconds (60.0 minutes)
 Expiry Time:   2025-12-09 15:30:00
 
-Access Token:
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+Access token withheld from terminal output.
 ```
 
 ---
